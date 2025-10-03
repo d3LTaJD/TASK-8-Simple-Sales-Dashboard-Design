@@ -1,0 +1,9 @@
+TASK 8: SALES DASHBOARD - BUSINESS INSIGHTS
+
+1. West region had the highest sales revenue, indicating strong market performance in that geographic area.
+
+2. Electronics category dominated sales, showing strong customer demand for technology products.
+
+3. Laptop was the top revenue-generating product, representing high-value sales performance.
+
+4. Sales showed consistent performance across the analyzed period, indicating stable business operations.
